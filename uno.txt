@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <base target="_top">
+    <style>
+      body { font-family: 'Segoe UI', sans-serif; margin: 0; padding: 15px; background-color: #f8f9fa; }
+      .card { background: white; padding: 15px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); margin-bottom: 10px; }
+      .stat { font-size: 24px; font-weight: bold; color: #1a73e8; }
+      .label { color: #5f6368; font-size: 12px; text-transform: uppercase; }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="label">Ventas Totales</div>
+      <div class="stat">$12,450</div>
+    </div>
+    <div class="card">
+      <div class="label">Tareas Pendientes</div>
+      <div class="stat">8</div>
+    </div>
+    <button onclick="google.script.run.actualizarDatos()" style="width:100%; padding:10px; border:none; background:#1a73e8; color:white; border-radius:4px; cursor:pointer;">Actualizar</button>
+  </body>
+</html>

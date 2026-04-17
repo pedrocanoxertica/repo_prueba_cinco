@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <base target="_top">
+    <style>
+      body { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; margin: 0; font-family: sans-serif; background: #fff; }
+      .loader { border: 5px solid #f3f3f3; border-top: 5px solid #4285f4; border-radius: 50%; width: 40px; height: 40px; animation: spin 1s linear infinite; }
+      @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+      p { margin-top: 15px; color: #666; }
+    </style>
+  </head>
+  <body>
+    <div class="loader"></div>
+    <p>Procesando datos, por favor espera...</p>
+    <script>
+      // Ejemplo: Cerrar automáticamente cuando el proceso termine
+      window.onload = () => {
+        google.script.run.withSuccessHandler(() => {
+          google.script.host.close();
+        }).miFuncionPesada();
+      };
+    </script>
+  </body>
+</html>
